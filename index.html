@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Таролог Исаева</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      background: #f5efe7 url('https://i.imgur.com/5pLAKJF.png'); 
+      color: #333; 
+      background-size: cover; 
+      background-attachment: fixed; 
+      margin: 0; 
+      padding: 0;
+    }
+    .container { 
+      max-width: 800px; 
+      margin: auto; 
+      padding: 20px; 
+      background: #ffffff; 
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1); 
+      border-radius: 8px; 
+    }
+    h1, h2 { 
+      text-align: center; 
+      color: #444; 
+      margin: 10px 0;
+    }
+    .about { 
+      text-align: center; 
+      margin-bottom: 20px; 
+      font-size: 18px; 
+      color: #555; 
+    }
+    .service { 
+      margin: 20px 0; 
+      cursor: pointer; 
+      transition: all 0.3s ease; 
+      padding: 10px; 
+      border-radius: 6px; 
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    .service:hover { 
+      background: #f0e6d6; 
+    }
+    .service.show { 
+      opacity: 1; 
+      transform: translateY(0); 
+      transition: all 0.6s ease;
+    }
+    .service-title { 
+      font-weight: bold; 
+      margin-bottom: 4px; 
+    }
+    .description { 
+      font-size: 14px; 
+      color: #666; 
+      margin-bottom: 4px; 
+    }
+    .price { 
+      color: #cc0000; 
+      margin-bottom: 6px; 
+    }
+    .contacts { 
+      text-align: center; 
+      margin-top: 30px; 
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.6s ease;
+    }
+    .contacts.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .button { 
+      display: inline-block; 
+      margin: 10px; 
+      padding: 12px 24px; 
+      border-radius: 8px; 
+      background: #f0e6d6; 
+      border: 1px solid #d4b26a; 
+      color: #333; 
+      text-decoration: none; 
+      font-weight: bold; 
+      transition: all 0.3s ease; 
+    }
+    .button:hover { 
+      background: #d4b26a; 
+      color: #fff; 
+      transform: scale(1.05); 
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.2); 
+    }
+
+    /* Адаптация под мобильные устройства */
+    @media screen and (max-width: 600px) {
+      .container { padding: 15px; margin: 10px; }
+      .service-title { font-size: 16px; }
+      .description { font-size: 13px; }
+      .price { font-size: 14px; }
+      .button { padding: 10px 20px; font-size: 14px; margin: 6px; }
+      h1 { font-size: 22px; }
+      .about { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Ольга Исаева</h1>
+    <p class="about">Таролог и консультант матрицы судьбы</p>
+    
+    <h1>Мои услуги</h1>
+    <p>Все консультации и курсы проводятся онлайн. Вы получаете чёткие ответы, разбор ситуации и рекомендации для вашего пути.</p>
+
+    <div class="service" onclick="window.open('https://wa.me/+79511622472?text=Привет, я хочу записаться на консультацию','_blank')">
+      <div class="service-title">Консультация Таро</div>
+      <div class="description">Ответы на любые вопросы — отношения, финансы, жизненный путь. Помощь в принятии решений.</div>
+      <div class="price">900 ₽ — мини расклад (1 вопрос)</div>
+      <div class="price">1800 ₽ — глубокий разбор (3 вопроса)</div>
+    </div>
+
+    <div class="service" onclick="window.open('https://wa.me/+79511622472?text=Привет, я хочу записаться на консультацию','_blank')">
+      <div class="service-title">Матрица судьбы</div>
+      <div class="description">Предназначение, энергии, таланты, отношения, финансы. Глубокое понимание себя и своих возможностей.</div>
+      <div class="price">2500 ₽</div>
+    </div>
+
+    <div class="service" onclick="window.open('https://wa.me/+79511622472?text=Привет, я хочу записаться на консультацию','_blank')">
+      <div class="service-title">Детская матрица</div>
+      <div class="description">Разбор ребёнка: таланты, особенности характера и рекомендации по развитию.</div>
+      <div class="price">2000 ₽</div>
+    </div>
+
+    <div class="service" onclick="window.open('https://wa.me/+79511622472?text=Привет, я хочу записаться на консультацию','_blank')">
+      <div class="service-title">Совместимость по матрице судьбы</div>
+      <div class="description">Причины конфликтов, подходит ли человек для отношений или бизнеса, точки роста пары.</div>
+      <div class="price">3500 ₽</div>
+    </div>
+
+    <div class="service" onclick="window.open('https://wa.me/+79511622472?text=Привет, я хочу записаться на консультацию','_blank')">
+      <div class="service-title">Матрица личного бренда</div>
+      <div class="description">Как себя проявлять, какие энергии транслировать, чтобы заметили клиенты; чего избегать.</div>
+      <div class="price">1600 ₽</div>
+    </div>
+
+    <div class="service" onclick="window.open('https://wa.me/+79511622472?text=Привет, я хочу записаться на консультацию','_blank')">
+      <div class="service-title">Прогностика (как услуга)</div>
+      <div class="description">Прогноз по энергиям на год, месяц, день — когда действовать, когда отдыхать.</div>
+      <div class="price">1500 ₽</div>
+    </div>
+
+    <h2>Обучение</h2>
+
+    <div class="service" onclick="window.open('https://wa.me/+79511622472?text=Привет, я хочу записаться на консультацию','_blank')">
+      <div class="service-title">Обучение Таро</div>
+      <div class="description">Закрытый Telegram-канал: видеоуроки, голосовые, моя поддержка, сертификат по окончанию курса.</div>
+      <div class="price">14600 ₽</div>
+    </div>
+
+    <div class="service" onclick="window.open('https://wa.me/+79511622472?text=Привет, я хочу записаться на консультацию','_blank')">
+      <div class="service-title">Таро — самостоятельный тариф</div>
+      <div class="description">Учебный курс с самостоятельной практикой и поддержкой в чате.</div>
+      <div class="price">7000 ₽</div>
+    </div>
+
+    <div class="service" onclick="window.open('https://wa.me/+79511622472?text=Привет, я хочу записаться на консультацию','_blank')">
+      <div class="service-title">Обучение прогностике</div>
+      <div class="description">Закрытый Telegram-канал: прогноз на периоды, практика, поддержка, сертификат.</div>
+      <div class="price">5400 ₽</div>
+    </div>
+
+    <div class="service" onclick="window.open('https://wa.me/+79511622472?text=Привет, я хочу записаться на консультацию','_blank')">
+      <div class="service-title">Обучение матрице</div>
+      <div class="description">Закрытый Telegram-канал: видеоуроки, задания, поддержка, сертификат. Освоение всех тонкостей
